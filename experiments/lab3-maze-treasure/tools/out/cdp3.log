@@ -1,0 +1,36 @@
+start: {"ok":true,"title":"Cocos Creator | lab3-maze-treasure","errors":[],"scene":"main","labels":{"Title":"实验三 · 迷宫寻宝（A* 寻路）","Seed":"种子 20261029　八方向","Info":"宝箱 0　步数 0　｜　A* 扩展 0 节点 · 路径 0 格 · 0.00 ms","Hint":"左键点击格子寻路　空格：直接去宝箱　R：换迷宫　V：搜索过程　D：四/八方向"},"seed":20261029,"diagonal":true,"showVisited":true,"origin":{"x":0,"y":0},"treasure":{"x":23,"y":11},"stats":{"expanded":0,"maxOpen":0,"cost":0,"pathLength":0,"elapsedMs":0},"collected":0,"steps":0,"state":0,"pathLen":0,"floors":281,"sealedRooms":2,"tile":40.8,"board":{"left":-612,"bottom":-419,"w":1224,"h":816},"graphics":["BgGfx","BoardGfx","OverlayGfx","ActorGfx"]}
+click treasure {"clientX":1067,"clientY":637,"ui":[987,408],"design":{"width":1280,"height":720},"rect":{"x":80,"y":84.875,"w":1280,"h":960}} -> {"state":1,"pathLen":38,"stats":{"expanded":111,"maxOpen":17,"cost":1122,"pathLength":38,"elapsedMs":1}}
+screenshot -> screenshot-search.png
+after walk: {"collected":1,"steps":37,"origin":{"x":23,"y":11},"treasure":{"x":11,"y":5},"state":0}
+screenshot -> screenshot-collect.png
+after D: {"diagonal":false,"seed":20261029,"stats":{"expanded":0,"maxOpen":0,"cost":0,"pathLength":0,"elapsedMs":0}}
+after Space: {"state":1,"pathLen":19,"stats":{"expanded":19,"maxOpen":15,"cost":540,"pathLength":19,"elapsedMs":0}}
+screenshot -> screenshot-4dir.png
+click wall {"x":2,"y":14} -> {"forbid":{"x":2,"y":14},"forbidTimer":0.5537999999988823,"state":0,"tip":"这里是墙，禁止通行"}
+screenshot -> screenshot-blocked.png
+after R: {"seed":20261030,"collected":0,"steps":0,"origin":{"x":0,"y":0},"treasure":{"x":23,"y":11},"floors":280,"sealed":2}
+screenshot -> screenshot-new-maze.png
+runtime errors: []
+console errors: []
+
+  [PASS] 场景 main 加载成功  (main)
+  [PASS] Canvas 上挂着 MazeScene 组件
+  [PASS] 程序化绘制节点齐全（4 个 Graphics）  (BgGfx,BoardGfx,OverlayGfx,ActorGfx)
+  [PASS] 迷宫为 30×20、地面格 281  (281)
+  [PASS] 生成了 2 个封闭密室  (2)
+  [PASS] 首帧 HUD 已填充标题  (实验三 · 迷宫寻宝（A* 寻路）)
+  [PASS] 首帧 HUD 显示种子与方向  (种子 20261029　八方向)
+  [PASS] 点击宝箱后进入移动状态并产生路径  (38)
+  [PASS] A* 扩展节点数 > 0  (111)
+  [PASS] 走到宝箱后 collected = 1  (1)
+  [PASS] 累计步数与路径长度一致  (37)
+  [PASS] 按 D 切到四方向  (false)
+  [PASS] 按空格后重新寻路（四方向）  (19)
+  [PASS] 点击墙体只标记禁止、不移动  ([object Object])
+  [PASS] 点击墙体给出提示文案  (这里是墙，禁止通行)
+  [PASS] 按 R 换迷宫（种子 +1、计数清零）  (20261030)
+  [PASS] 新迷宫仍为 30×20 且有密室  (280)
+  [PASS] 运行期间无 JS 异常  (0)
+  [PASS] 无 console.error  (0)
+
+=========== 结果：19 / 19 项通过 ===========

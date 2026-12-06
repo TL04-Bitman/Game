@@ -1,0 +1,24 @@
+#pragma code_page(65001)
+
+#include "resource.h"
+#include "afxres.h"
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "文件(&F)"
+    BEGIN
+        MENUITEM "重新生成地图(&R)\tR", ID_MAP_REGENERATE
+        MENUITEM "暂停/继续(&P)\tSpace", ID_MAP_PAUSE
+        MENUITEM SEPARATOR
+        MENUITEM "退出(&X)", ID_APP_EXIT
+    END
+    POPUP "帮助(&H)"
+    BEGIN
+        MENUITEM "关于(&A)", ID_APP_ABOUT
+    END
+END
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME "实验一  等距菱形地图"
+END

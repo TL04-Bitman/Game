@@ -1,0 +1,7 @@
+Cocos Creator 构建失败，退出码 36；详�?temp/logs/project.log
+����λ�� C:\Users\33006\Desktop\test2\experiments\lab3-maze-treasure\build-web.ps1:22 �ַ�: 5
++     throw "Cocos Creator 构建失败，退出码 $($p.ExitCode)；详�?temp/logs/p ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Cocos Creator �...ogs/project.log:String) [], RuntimeException
+    + FullyQualifiedErrorId : Cocos Creator 构建失败，退出码 36；详�?temp/logs/project.log
+ 
