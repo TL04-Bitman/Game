@@ -1,0 +1,15 @@
+所在位置 C:\Users\33006\Desktop\test2\build-web.ps1:33 字符: 44
++ ...    default { Write-Host '鏈煡閫�鍑虹爜锛岃鏌ョ湅鏃ュ織' -ForegroundColor Yellow }
++                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+字符串缺少终止符: '。
+所在位置 C:\Users\33006\Desktop\test2\build-web.ps1:31 字符: 8
++     32 { Write-Host '鏋勫缓鍙傛暟涓嶅悎娉曪紝璇锋煡鐪嬫棩蹇? -ForegroundColor Red }
++        ~
+语句块或类型定义中缺少右“}”。
+所在位置 C:\Users\33006\Desktop\test2\build-web.ps1:29 字符: 25
++ switch ($proc.ExitCode) {
++                         ~
+语句块或类型定义中缺少右“}”。
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : TerminatorExpectedAtEndOfString
+ 

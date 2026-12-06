@@ -1,0 +1,11 @@
+Cocos Creator 3.8.8 环境已加载：
+  JAVA_HOME          = C:\Users\33006\Cocos\jdk17\jdk-17.0.20.1+1
+  ANDROID_HOME       = C:\Users\33006\AppData\Local\Android\Sdk
+  ANDROID_NDK_HOME   = C:\Users\33006\AppData\Local\Android\Sdk\ndk\22.1.7171670
+  COCOS_CREATOR_HOME = C:\Users\33006\Cocos\Creator\3.8.8
+
+验证：java -version / adb version / sdkmanager --version
+构建 web-desktop (debug) ...
+Creator 退出码: -2147483645
+日志: C:\Users\33006\Desktop\test2\build\logs\web-debug.out.log
+未知退出码，请查看日志

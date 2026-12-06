@@ -1,0 +1,9 @@
+{
+    "platform":  "web-desktop",
+    "debug":  true,
+    "buildPath":  "project://build",
+    "outputName":  "web-desktop",
+    "packages":  {
+
+                 }
+}

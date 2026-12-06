@@ -1,0 +1,16 @@
+[9440:1020/164808.640:ERROR:network_change_notifier_win.cc(268)] WSALookupServiceBegin failed with: 10108
+android 插件构建配置无版本号，将跳过数据迁移
+Check build parameter mainBundleCompressionType (merge_dep) failed,  compression type(undefined) is invalid for this platform!, and the default value "merge_dep" will be used instead. mainBundleCompressionType (merge_dep) validation failed,  compression type(undefined) is invalid for this platform!, and the default value "merge_dep" will be used instead.
+Warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+    at console.warn (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.warn (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1637)
+    at NewConsole.warn (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2358)
+    at warnModuleFallBack (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\utils.ccc:1:3336)
+    at checkProjectSetting (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\common-options-validator.ccc:1:8200)
+    at BuildTask.initOptions (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:9952)
+    at BuildTask.init (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3382)
+    at BuildTask.run (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3885)
+    at build (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)
+    at Ipc.<anonymous> (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+2026-10-20 16:48:19 - warn: 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+

@@ -1,0 +1,35 @@
+{
+    "platform":  "android",
+    "debug":  true,
+    "buildPath":  "project://build",
+    "outputName":  "android",
+    "name":  "test2",
+    "packages":  {
+                     "android":  {
+                                     "packageName":  "com.example.tbsf",
+                                     "orientation":  {
+                                                         "portrait":  false,
+                                                         "upsideDown":  false,
+                                                         "landscapeLeft":  true,
+                                                         "landscapeRight":  false
+                                                     },
+                                     "apiLevel":  35,
+                                     "appABIs":  [
+                                                     "arm64-v8a",
+                                                     "x86_64"
+                                                 ],
+                                     "useDebugKeystore":  true,
+                                     "appBundle":  false,
+                                     "androidInstant":  false,
+                                     "swappy":  false,
+                                     "renderBackEnd":  {
+                                                           "vulkan":  false,
+                                                           "gles3":  true,
+                                                           "gles2":  false
+                                                       },
+                                     "sdkPath":  "C:/Users/33006/AppData/Local/Android/Sdk",
+                                     "ndkPath":  "C:/Users/33006/AppData/Local/Android/Sdk/ndk/22.1.7171670",
+                                     "javaHome":  "C:/Users/33006/Cocos/jdk17/jdk-17.0.20.1+1"
+                                 }
+                 }
+}
