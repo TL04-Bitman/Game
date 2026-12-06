@@ -1,0 +1,144 @@
+2026-10-20 16:48:10 - log: Load engine in C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine
+2026-10-20 16:48:10 - log: Register native engine in C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\native
+2026-10-20 16:48:11 - log: Request namespace: device-list
+2026-10-20 16:48:17 - warn: android 插件构建配置无版本号，将跳过数据迁移
+2026-10-20 16:48:19 - warn: Check build parameter mainBundleCompressionType (merge_dep) failed,  compression type(undefined) is invalid for this platform!, and the default value "merge_dep" will be used instead. mainBundleCompressionType (merge_dep) validation failed,  compression type(undefined) is invalid for this platform!, and the default value "merge_dep" will be used instead.
+2026-10-20 16:48:19 - warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块Warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+    at console.warn (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\node_modules\@sentry\core\src\utils-hoist\instrument\console.ts:40:14)
+    at NewConsole.warn (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\asset-db\dist\worker\console.ccc:1:1637)
+    at NewConsole.warn (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\console.ccc:1:2358)
+    at warnModuleFallBack (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\utils.ccc:1:3336)
+    at checkProjectSetting (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\share\common-options-validator.ccc:1:8200)
+    at BuildTask.initOptions (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:9952)
+    at BuildTask.init (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3382)
+    at BuildTask.run (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3885)
+    at build (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4763)
+    at Ipc.<anonymous> (C:\Users\33006\Cocos\Creator\3.8.8\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+2026-10-20 16:48:19 - log: 2026-10-20 16:48:19 - log: Asset DB is paused with build!
+
+2026-10-20 16:48:19 - warn: 2026-10-20 16:48:19 - warn: 当前引擎模块配置内有部分模块 gfx-webgl×, gfx-webgl2× 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+
+2026-10-20 16:48:19 - log: 2026-10-20 16:48:19 - log: creating executor ...
+
+2026-10-20 16:48:19 - log: 2026-10-20 16:48:19 - log: run build task Query asset bundle success in 102 ms√, progress: 16%
+
+2026-10-20 16:48:19 - log: 2026-10-20 16:48:19 - log: run build task Query asset bundle success in √, progress: 21%
+
+2026-10-20 16:48:20 - log: 2026-10-20 16:48:20 - log: [buildPolyfillsCommand]enter sub process 27132, 9229, see: chrome://inspect/#devices
+
+2026-10-20 16:48:21 - log: 2026-10-20 16:48:21 - log: [buildPolyfillsCommand]Caught exception during build core-js: WebpackOptionsValidationError: Invalid configuration object. Webpack has been initialised using a configuration object that does not match the API schema. - configuration.entry should be an non-empty array.   -> A non-empty array of non-empty stringsThis may indicates the core-js polyfill is not necessary. See https://github.com/zloirock/core-js/issues/822
+
+2026-10-20 16:48:22 - log: 2026-10-20 16:48:22 - log: [buildScriptCommand]Number of non-entry chunks: 2
+
+2026-10-20 16:48:23 - log: 2026-10-20 16:48:23 - log: [buildEngineCommand]enter sub process 9832, 9229, see: chrome://inspect/#devices
+
+2026-10-20 16:48:24 - log: 2026-10-20 16:48:24 - log: [buildEngineCommand]start build engine with options: {"engine":"C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine","out":"C:\\Users\\33006\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\1bda96f3675cea7971313b67cbaa88ef","platform":"ANDROID","moduleFormat":"system","compress":false,"split":false,"nativeCodeBundleMode":"wasm","assetURLFormat":"runtime-resolved","noDeprecatedFeatures":false,"sourceMap":false,"features":["2d","affine-transform","animation","audio","base","custom-pipeline","dragon-bones","graphics","intersection-2d","mask","particle-2d","physics-2d-box2d","profiler","rich-text","spine-3.8","tiled-map","tween","ui","video","webview","custom-pipeline-builtin-scripts"],"loose":true,"mode":"BUILD","flags":{"DEBUG":true,"LOAD_BULLET_MANUALLY":false,"LOAD_SPINE_MANUALLY":false},"metaFile":"C:\\Users\\33006\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\1bda96f3675cea7971313b67cbaa88ef.meta\\meta.json","mangleProperties":false,"inlineEnum":true,"incremental":"C:\\Users\\33006\\AppData\\Local\\Temp\\CocosCreator\\3.8.8\\builder\\engine\\1bda96f3675cea7971313b67cbaa88ef.watch-files.json","targets":"chrome 80","wasmCompressionMode":false,"mangleConfigJsonMtime":0}
+
+2026-10-20 16:48:24 - log: 2026-10-20 16:48:24 - log: [buildEngineCommand]Module source "internal-constants":function tryDefineGlobal (name, value) {    const _global = typeof window === 'undefined' ? global : window;    if (typeof _global[name] === 'undefined') {        return (_global[name] = value);    } else {        // eslint-disable-next-line @typescript-eslint/no-unsafe-return        return _global[name];    }}export const HTML5 = false;export const NATIVE = true;export const ANDROID = true;export const IOS = false;export const MAC = false;export const WINDOWS = false;export const LINUX = false;export const OHOS = false;export const OPEN_HARMONY = false;export const WECHAT = false;tryDefineGlobal('CC_WECHAT', false);export const WECHAT_MINI_PROGRAM = false;export const XIAOMI = false;tryDefineGlobal('CC_XIAOMI', false);export const ALIPAY = false;tryDefineGlobal('CC_ALIPAY', false);export const TAOBAO = false;export const TAOBAO_MINIGAME = false;export const BYTEDANCE = false;tryDefineGlobal('CC_BYTEDANCE', false);export const OPPO = false;tryDefineGlobal('CC_OPPO', false);export const VIVO = false;tryDefineGlobal('CC_VIVO', false);export const HUAWEI = false;tryDefineGlobal('CC_HUAWEI', false);export const MIGU = false;tryDefineGlobal('CC_MIGU', false);export const HONOR = false;tryDefineGlobal('CC_HONOR', false);export const COCOS_RUNTIME = false;tryDefineGlobal('CC_COCOS_RUNTIME', false);export const EDITOR = false;tryDefineGlobal('CC_EDITOR', false);export const EDITOR_NOT_IN_PREVIEW = false;export const PREVIEW = false;tryDefineGlobal('CC_PREVIEW', false);export const BUILD = true;tryDefineGlobal('CC_BUILD', true);export const TEST = false;tryDefineGlobal('CC_TEST', false);export const DEBUG = true;tryDefineGlobal('CC_DEBUG', true);export const SERVER_MODE = false;export const DEV = false;tryDefineGlobal('CC_DEV', false);export const MINIGAME = false;tryDefineGlobal('CC_MINIGAME', false);export const RUNTIME_BASED = false;tryDefineGlobal('CC_RUNTIME_BASED', false);export const SUPPORT_JIT = true;tryDefineGlobal('CC_SUPPORT_JIT', true);export const JSB = true;tryDefineGlobal('CC_JSB', true);export const NOT_PACK_PHYSX_LIBS = false;export const NET_MODE = 0;export const WEBGPU = false;export const NATIVE_CODE_BUNDLE_MODE = 1;export const WASM_SUBPACKAGE = false;export const CULL_MESHOPT = true;export const LOAD_SPINE_MANUALLY = false;export const LOAD_BOX2D_MANUALLY = false;export const LOAD_BULLET_MANUALLY = false;export const LOAD_PHYSX_MANUALLY = false;export const USE_3D = false;export const USE_UI_SKEW = false;export const USE_XR = false;export const USE_SORTING_2D = false;
+
+2026-10-20 16:48:24 - log: 2026-10-20 16:48:24 - log: [buildEngineCommand]Module source "cc":export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\2d.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\sorting.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\animation.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\audio.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\base.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\graphics.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\mask.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-box2d.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\physics-2d-framework.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\profiler.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\rich-text.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\spine.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\tween.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\ui.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\video.ts';export * from 'C:\\Users\\33006\\Cocos\\Creator\\3.8.8\\resources\\resources\\3d\\engine\\exports\\webview.ts';
+
+2026-10-20 16:48:37 - log: 2026-10-20 16:48:37 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\dragon-bones\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\dragon-bones\index.jsb.ts
+
+2026-10-20 16:48:38 - log: 2026-10-20 16:48:37 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\custom\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\custom\index.jsb.ts
+
+2026-10-20 16:48:38 - log: 2026-10-20 16:48:37 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\index.jsb.ts
+
+2026-10-20 16:48:38 - log: 2026-10-20 16:48:37 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\index.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\rendering\index.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\index.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\root.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\root.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\index.jsb.ts
+
+2026-10-20 16:48:38 - log: 2026-10-20 16:48:38 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\2d\renderer\native-2d.jsb.ts
+
+2026-10-20 16:48:38 - log: 2026-10-20 16:48:38 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\material.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\material.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\node.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\node.jsb.ts
+
+2026-10-20 16:48:38 - log: 2026-10-20 16:48:38 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\index.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\index.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\pass.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\pass.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\program-lib.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\program-lib.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\material-instance.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\material-instance.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-scene.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-scene.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-window.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\render-window.jsb.ts
+
+2026-10-20 16:48:38 - log: 2026-10-20 16:48:38 - log: [buildEngineCommand]Redirect module internal:native to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\native-binding\impl.ts
+
+2026-10-20 16:48:39 - log: 2026-10-20 16:48:39 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\asset-manager\builtin-res-mgr.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\asset-manager\builtin-res-mgr.jsb.ts
+
+2026-10-20 16:48:39 - log: 2026-10-20 16:48:39 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\runtime-exports.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\animation\marionette\index-empty.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:39 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\asset.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\asset.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:39 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\scene-asset.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\scene-asset.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:39 - log: [buildEngineCommand]Redirect module pal/audio to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\pal\audio\native\player.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\misc\create-mesh.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\misc\create-mesh.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\assets\mesh.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\assets\mesh.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\models\morph-model.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\3d\models\morph-model.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-base.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-base.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module pal/minigame to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\pal\minigame\non-minigame.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-2d.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-2d.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\image-asset.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\image-asset.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\camera.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\camera.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\submodel.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\submodel.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\native-pools.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\core\native-pools.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\render-texture.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\render-texture.jsb.ts
+
+2026-10-20 16:48:40 - log: 2026-10-20 16:48:40 - log: [buildEngineCommand]Redirect module pal/system-info to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\pal\system-info\native\system-info.tsRedirect module pal/env to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\pal\env\native\env.tsRedirect module pal/pacer to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\pal\pacer\pacer-native.ts
+
+2026-10-20 16:48:41 - log: 2026-10-20 16:48:41 - log: [buildEngineCommand]Redirect module pal/input to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\pal\input\native\index.ts
+
+2026-10-20 16:48:41 - log: 2026-10-20 16:48:41 - log: [buildEngineCommand]Redirect module pal/screen-adapter to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\pal\screen-adapter\native\screen-adapter.ts
+
+2026-10-20 16:48:41 - log: 2026-10-20 16:48:41 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\buffer-asset.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\buffer-asset.jsb.ts
+
+2026-10-20 16:48:42 - log: 2026-10-20 16:48:42 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene-globals.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\scene-graph\scene-globals.jsb.ts
+
+2026-10-20 16:48:43 - log: 2026-10-20 16:48:42 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\base\pipeline-state.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\gfx\base\pipeline-state.jsb.ts
+
+2026-10-20 16:48:43 - log: 2026-10-20 16:48:42 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\spine\lib\spine-version-3.8.ts
+
+2026-10-20 16:48:43 - log: 2026-10-20 16:48:43 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\effect-asset.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\effect-asset.jsb.ts
+
+2026-10-20 16:48:43 - log: 2026-10-20 16:48:43 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\simple-texture.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\simple-texture.jsb.ts
+
+2026-10-20 16:48:43 - log: 2026-10-20 16:48:43 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\rendering-sub-mesh.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\rendering-sub-mesh.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-cube.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\asset\assets\texture-cube.jsb.ts
+
+2026-10-20 16:48:43 - log: 2026-10-20 16:48:43 - log: [buildEngineCommand]Redirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\model.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\model.jsb.tsRedirect module C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\reflection-probe.ts to C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\cocos\render-scene\scene\reflection-probe.jsb.ts
+
+2026-10-20 16:48:44 - log: 2026-10-20 16:48:44 - log: [buildEngineCommand]Rollup warning 'THIS_IS_UNDEFINED' is omitted for C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\dragonbones-js\out\dragonBones.js
+
+2026-10-20 16:48:44 - log: 2026-10-20 16:48:44 - log: [buildEngineCommand]Rollup warning 'THIS_IS_UNDEFINED' is omitted for C:\Users\33006\Cocos\Creator\3.8.8\resources\resources\3d\engine\node_modules\@cocos\dragonbones-js\out\dragonBones.js
+
+2026-10-20 16:48:45 - log: 2026-10-20 16:48:45 - log: [buildEngineCommand]==== Performance ====
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:45 - log: [buildEngineCommand]{"# BUILD":[20405.3909,1104921288,1278306952],"## initialize":[12196.230899999999,429141924,602693988],"- plugin 6 (node-resolve) - buildStart":[0.06150000000025102,-145956,173409788],"- plugin 8 (commonjs) - buildStart":[0.018100000000231375,3312,173413944],"- plugin 9 (@cocos/typescript) - buildStart":[12196.101200000001,429277648,602691996],"## generate module graph":[6970.4238000000005,619810460,1222505036],"- plugin 0 (commonjs--resolver) - resolveId":[18.414000000011583,-6357800,1222280160],"- plugin 1 (@cocos/ccbuild|external-loader) - resolveId":[9.868200000091747,548108,1223461472],"- plugin 2 (@cocos/ccbuild|module-overrides) - resolveId":[4.19769999989694,185708,1223462620],"- plugin 3 (virtual) - resolveId":[12.536300000057963,-854436,1223464564],"- plugin 1 (@cocos/ccbuild|external-loader) - load":[1.4257000000125117,104688,1223546696],"- plugin 2 (@cocos/ccbuild|module-overrides) - load":[5.088499999988926,1445908,1223548792],"- plugin 3 (virtual) - load":[0.8455000000376458,-355920,1223549580],"- plugin 7 (json) - transform":[2.415900000034526,698012,1222853568],"- plugin 8 (commonjs) - transform":[102.62770000002274,14034092,1222855156],"- plugin 10 (babel) - transform":[145.6699000000208,3234744,1222880944],"generate ast":[512.0644999998913,146276252,1223457120],"- plugin 4 (@cocos/ccbuild|module-query-plugin) - resolveId":[6.904499999998734,2078392,1223466636],"- plugin 5 (ts-paths) - resolveId":[3.320700000089346,649724,1223467796],"- plugin 9 (@cocos/typescript) - resolveId":[1336.0951000000277,85791144,1223531888],"- plugin 10 (babel) - resolveId":[0.9926000000177737,79628,1223532808],"- plugin 6 (node-resolve) - resolveId":[7.2836999999854015,-3742832,1223533976],"- plugin 6 (node-resolve) - load":[1.414699999982986,105660,1223550376],"- plugin 8 (commonjs) - load":[1.2272000000193657,-86644,1223551164],"- plugin 9 (@cocos/typescript) - load":[14.682400000008784,7075784,1223563308],"- plugin 10 (babel) - load":[115.87149999999747,6620600,1223572936],"## sort and bind modules":[100.38249999999971,5770484,1228275744],"## mark included statements":[1126.6463000000003,49496464,1277772392],"treeshaking pass 1":[311.7025999999969,30305392,1258775172],"treeshaking pass 2":[311.71440000000075,14542476,1273317832],"treeshaking pass 3":[102.94470000000001,305576,1273623592],"treeshaking pass 4":[78.07500000000073,-3113924,1270509852],"treeshaking pass 5":[59.231700000000274,2485480,1272995516],"treeshaking pass 6":[53.96740000000136,-2402524,1270593176],"treeshaking pass 7":[53.77400000000125,2703332,1273296692],"treeshaking pass 8":[47.360200000002806,1671704,1274968580],"treeshaking pass 9":[58.20880000000034,1458704,1276427468],"treeshaking pass 10":[48.828999999997905,1344324,1277771976],"- plugin 8 (commonjs) - buildEnd":[0.007299999997485429,372,1277775320],"- plugin 9 (@cocos/typescript) - buildEnd":[11.453600000000733,530252,1278305756]}====             ====
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: run build task Build script success in 26 s√, progress: 26%
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: run build task Build Assets success in 54 ms√, progress: 31%
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: run build task Sort some build options to settings.json success in -1 h -1 min -1 s√, progress: 33%
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: run build task Fill script data to settings success in -1 h -1 min -1 s√, progress: 34%
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: run build task Sort some build options to settings.json success in 2 ms√, progress: 36%
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: run build task Sort build template success in 35 ms√, progress: 43%
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: While replace template content, file C:\Users\33006\Desktop\test2\build\android\proj\main.cpp
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: While replace template content, file C:\Users\33006\Desktop\test2\build\android\proj\main.m
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: While replace template content, file C:\Users\33006\Desktop\test2\native\engine\android/entry/src/main/config.json
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: update settings.properties
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: update gradle.properties
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: AndroidAPI level 35
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: android instant not configured
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: run build task Add md5 suffix to assets success in -1 h -1 min -1 s√, progress: 56%
+
+2026-10-20 16:48:46 - log: 2026-10-20 16:48:46 - log: Asset DB is resume!
+
