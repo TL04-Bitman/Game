@@ -1,0 +1,14 @@
+{
+  "version": "2.3.14",
+  "sourceTimeStamp": 1695718716000,
+  "outputTimeStamps": {
+    "log.json": 1792485877036.226,
+    "out.bin": 1792485877036.226,
+    "out.gltf": 1792485877036.226
+  },
+  "options": {
+    "preferLocalTimeSpan": false,
+    "smartMaterialEnabled": false,
+    "matchMeshNames": false
+  }
+}
